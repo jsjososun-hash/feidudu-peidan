@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fcf8f2">
+<title>肥嘟嘟肉业 · 接龙配单</title>
+<meta name="description" content="粘贴微信接龙，按商品备货、按客户配单。手机上直接勾选核对。">
+<meta property="og:title" content="肥嘟嘟肉业 · 接龙配单">
+<meta property="og:description" content="粘贴今日接龙，一键整理明日备货单和客户配单。">
+<meta property="og:image" content="https://jsjososun-hash.github.io/feidudu-peidan/cover.jpg">
+<link rel="canonical" href="https://jsjososun-hash.github.io/feidudu-peidan/">
+<link rel="image_src" href="https://jsjososun-hash.github.io/feidudu-peidan/cover.jpg">
+<meta property="og:url" content="https://jsjososun-hash.github.io/feidudu-peidan/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="肥嘟嘟肉业">
+<meta property="og:image:secure_url" content="https://jsjososun-hash.github.io/feidudu-peidan/cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta itemprop="name" content="肥嘟嘟肉业 · 接龙配单">
+<meta itemprop="description" content="粘贴今日接龙，一键整理明日备货单和客户配单。">
+<meta itemprop="image" content="https://jsjososun-hash.github.io/feidudu-peidan/cover.jpg">
+<link rel="apple-touch-icon" href="cover.jpg">
+<link rel="icon" href="cover.jpg" type="image/jpeg">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<div style="height:0;overflow:hidden" aria-hidden="true"><img src="https://jsjososun-hash.github.io/feidudu-peidan/cover.jpg" width="360" height="360" alt="肥嘟嘟肉业接龙配单" fetchpriority="high" loading="eager"></div>
+<header><div class="wrap bar"><img alt="肥嘟嘟肉业" src="logo.png"><button id="help" data-icon="help">使用说明</button></div></header>
+<main class="wrap">
+<section class="intro">
+  <div><h1>接龙配单</h1><p>今日接龙，明日备货</p></div>
+  <label class="date"><span data-icon="day">配单日期</span><input type="date" id="date" required></label>
+</section>
+<div class="workspace">
+<section class="card entry">
+  <div class="head"><h2 data-icon="paste">接龙原文</h2><button id="clear" data-icon="trash">清理数据</button></div>
+  <textarea id="source" autocomplete="off" maxlength="30000" spellcheck="false" aria-label="接龙原文" placeholder="在这里长按粘贴微信群接龙…"></textarea>
+  <div id="hint" aria-hidden="true">#接龙<br>1. 小林 前腿肉3斤去皮，排骨2斤<br>2. 阿芳 前腿肉2斤，猪腰4个<br>3. 老陈 肋排一斤半，猪肝20元</div>
+  <div class="below"><span id="count"></span><button id="example">填入示例</button><button id="paste" data-icon="copy">粘贴</button></div>
+  <button class="primary" id="start" data-icon="sort">一键整理</button>
+  <button id="undo" hidden>恢复上次整理的原文</button>
+  <div class="security" data-icon="lock" id="privacy">仅保存在本机，不上传订单</div>
+</section>
+<section class="card result" id="result" tabindex="-1">
+<div class="head"><h2 data-icon="list" id="title">整理预览</h2><span class="sample" id="badge">示例数据</span></div>
+<div id="overview"></div>
+<div id="issues"></div>
+<nav><button id="stock" data-icon="box">按商品备货</button><button id="client" data-icon="user">按客户配单</button></nav>
+<div id="progress"></div>
+<div id="list"></div>
+<div class="actions"><button id="copy" data-icon="copy">复制清单</button><button id="print" data-icon="print">打印 / PDF</button></div>
+</section>
+</div>
+</main>
+<div role="status" id="toast" hidden></div>
+<dialog id="dialog"><div id="sheet"></div></dialog>
+<div id="paper"></div>
+<script src="app.js?v=1"></script>
+</body></html>
